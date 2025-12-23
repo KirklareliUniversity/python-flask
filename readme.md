@@ -66,4 +66,7 @@ Uygulama başarıyla başlatıldıktan sonra, tarayıcınızı açın ve aşağ�
 
 [http://127.0.0.1:5000/](http://127.0.0.1:5000/)
 
+
 Sunucuyu durdurmak için terminalde CTRL+C tuşlarına basın.
+
+-**Buğsenur Gençer**
